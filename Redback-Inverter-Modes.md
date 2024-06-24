@@ -2,9 +2,11 @@
 
 Below is a table of the full list of possible modes that the inverter can be set to using the Redback 'Schedule' capability via the API. 
 
-Most people will be familiar with the first 6 (Auto, Charge Battery, Discharge Battery, Import Power, Export Power) from using the Redback Portal where only those options have been made available. Those 6 are fairly easy to understand what they do and what impact they have on power flowing through your system and to/from the grid.
+Most people will be familiar with the first 6 (Auto, Charge Battery, Discharge Battery, Import Power, Export Power) from using the Redback Portal where only those options have been made available. Those 6 are fairly easy to understand what they do and what impact they have on power flowing through your system and to/from the grid. If you are using the Scheduling capability that has been enabled in the Home Assistant Redback Integration the additional modes are available to use.
 
 The rest which may not be as familiar to you, may need a little time to read, reread again before they start to make sense and what they accomplish, particularly when looking to curtail your export power during negative fit pricing.
+
+They are more advanced modes of operating your Redback inverter and some will require having a Redback battery attached to your system for them to work.
 
 
 | Mode | Description |
